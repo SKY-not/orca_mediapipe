@@ -1,0 +1,188 @@
+{
+  "thumb": [
+    {
+      "servo_id": 12,
+      "name": "TCMC",
+      "type": "hls",
+      "ratio": 11.3571,
+      "offset": 1598.71,
+      "servo_min": 1072,
+      "servo_max": 2103,
+      "angle_min": -46.4,
+      "angle_max": 44.4
+    },
+    {
+      "servo_id": 11,
+      "name": "TMCP",
+      "type": "hls",
+      "ratio": 7.5455,
+      "offset": 878.0,
+      "servo_min": 709,
+      "servo_max": 1228,
+      "angle_min": -22.4,
+      "angle_max": 46.4
+    },
+    {
+      "servo_id": 9,
+      "name": "TPIP",
+      "type": "hls",
+      "ratio": 10.4889,
+      "offset": 957.0,
+      "servo_min": 925,
+      "servo_max": 2132,
+      "angle_min": -3.1,
+      "angle_max": 112.0
+    },
+    {
+      "servo_id": 10,
+      "name": "TDIP",
+      "type": "hls",
+      "ratio": -9.8,
+      "offset": 1376.0,
+      "servo_min": 751,
+      "servo_max": 1568,
+      "angle_min": -19.6,
+      "angle_max": 63.8
+    }
+  ],
+  "index": [
+    {
+      "servo_id": 7,
+      "name": "IMCP",
+      "type": "hls",
+      "ratio": -8.04,
+      "offset": 1240.0,
+      "servo_min": 1131,
+      "servo_max": 1539,
+      "angle_min": -37.2,
+      "angle_max": 13.6
+    },
+    {
+      "servo_id": 6,
+      "name": "IPIP",
+      "type": "hls",
+      "ratio": 8.8125,
+      "offset": 206.19,
+      "servo_min": 55,
+      "servo_max": 941,
+      "angle_min": -17.2,
+      "angle_max": 83.4
+    },
+    {
+      "servo_id": 5,
+      "name": "IDIP",
+      "type": "hls",
+      "ratio": 9.7,
+      "offset": 1176.0,
+      "servo_min": 910,
+      "servo_max": 2214,
+      "angle_min": -27.4,
+      "angle_max": 107.0
+    }
+  ],
+  "middle": [
+    {
+      "servo_id": 8,
+      "name": "MMCP",
+      "type": "hls",
+      "ratio": -13.8235,
+      "offset": 1060.0,
+      "servo_min": 943,
+      "servo_max": 1328,
+      "angle_min": -19.4,
+      "angle_max": 8.5
+    },
+    {
+      "servo_id": 16,
+      "name": "MPIP",
+      "type": "hls",
+      "ratio": 9.9787,
+      "offset": 1368.91,
+      "servo_min": 1292,
+      "servo_max": 2298,
+      "angle_min": -7.7,
+      "angle_max": 93.1
+    },
+    {
+      "servo_id": 1,
+      "name": "MDIP",
+      "type": "hls",
+      "ratio": 9.6818,
+      "offset": 577.64,
+      "servo_min": 403,
+      "servo_max": 1479,
+      "angle_min": -18.0,
+      "angle_max": 93.1
+    }
+  ],
+  "ring": [
+    {
+      "servo_id": 13,
+      "name": "RMCP",
+      "type": "hls",
+      "ratio": -16.75,
+      "offset": 749.25,
+      "servo_min": 635,
+      "servo_max": 882,
+      "angle_min": -7.9,
+      "angle_max": 6.8
+    },
+    {
+      "servo_id": 15,
+      "name": "RPIP",
+      "type": "hls",
+      "ratio": 9.8506,
+      "offset": 1712.45,
+      "servo_min": 1530,
+      "servo_max": 2611,
+      "angle_min": -18.5,
+      "angle_max": 91.2
+    },
+    {
+      "servo_id": 14,
+      "name": "RDIP",
+      "type": "hls",
+      "ratio": 10.2674,
+      "offset": 985.4,
+      "servo_min": 1012,
+      "servo_max": 1955,
+      "angle_min": 2.6,
+      "angle_max": 94.4
+    }
+  ],
+  "pinky": [
+    {
+      "servo_id": 4,
+      "name": "PMCP",
+      "type": "hls",
+      "ratio": -13.75,
+      "offset": 851.0,
+      "servo_min": 485,
+      "servo_max": 943,
+      "angle_min": -6.7,
+      "angle_max": 26.6
+    },
+    {
+      "servo_id": 2,
+      "name": "PPIP",
+      "type": "hls",
+      "ratio": 10.8333,
+      "offset": -216.0,
+      "servo_min": -469,
+      "servo_max": 766,
+      "angle_min": -23.4,
+      "angle_max": 90.6
+    },
+    {
+      "servo_id": 3,
+      "name": "PDIP",
+      "type": "hls",
+      "ratio": 10.0421,
+      "offset": -3.0,
+      "servo_min": -241,
+      "servo_max": 953,
+      "angle_min": -23.7,
+      "angle_max": 95.2
+    }
+  ]
+}
